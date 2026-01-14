@@ -375,27 +375,6 @@ These launchers set the terminal encoding to UTF-8 so logging of emojis and othe
 }
 ```
 
-**Lifecycle:**
-
-1. **First Run**: File doesn't exist → Empty set → Process all emails
-2. **After Processing**: Save email IDs to file
-3. **Next Run**: Load file → Skip processed emails → Process only new ones
-4. **Continuous**: File grows with each run (only new IDs added)
-
-**Why JSON File?**
-
-- ✅ **No Database**: Simple file-based storage
-- ✅ **Portable**: Easy to backup/restore
-- ✅ **Readable**: Can inspect/edit manually
-- ✅ **Fast**: For typical volumes (< 10,000 emails)
-- ✅ **Reliable**: File system is stable
-
-**Limitations:**
-- ⚠️ For very large volumes (> 100,000 emails), consider database
-- ⚠️ File can grow large (but still manageable)
-
----
-
 ## 🎯 Challenges Faced
 
 ### Challenge 1: HTML Email Conversion
@@ -575,17 +554,6 @@ See the `proof/` folder for:
 
 ---
 
-## 📄 License
-
-This project is for educational purposes.
-
----
-
-## 👤 Author
-
-[Your Full Name Here]
-
----
 
 ## 🙏 Acknowledgments
 
