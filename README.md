@@ -1,6 +1,6 @@
 # Gmail to Google Sheets Automation
 
-**Author:** [Your Full Name Here]
+**Author:** [Vaishnavi Mittal]
 
 A Python automation system that reads unread emails from Gmail and logs them to a Google Sheet. This system uses OAuth 2.0 authentication and prevents duplicate entries.
 
