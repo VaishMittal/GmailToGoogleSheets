@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Credentials and Secrets (CRITICAL - DO NOT COMMIT)
+credentials/credentials.json
+credentials/token.json
+credentials/state.json
+
+# Logs
+*.log
+gmail_to_sheets.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Proof folder (may contain screenshots)
+# Uncomment if you don't want to commit proof files
+# proof/
+
+# Temporary files
+*.tmp
+*.bak
+
+*.mp4
+*.mov
+*.webm
